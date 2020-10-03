@@ -1,0 +1,4 @@
+- Setup should be completely automatic. E.g. when the primary node is switched on, it boots up and automatically begins broadcasting its wireless network. When the other nodes are switched on, they automatically connect to the network and begin listening for streamed audio.
+- Physical LEDs and switches for status indication/troubleshooting:
+    - Each Pi has two LEDs on the outside of the enclosure, one indicating power and the other indicating WiFi status (other LEDs?)
+    - Each Pi has two physical switches, one for turning power on/off, and one for toggling WiFi on/off. This way if a node fails to connect, it can be moved closer to the primary and the switch can be used to toggle the WiFi without rebooting it.
