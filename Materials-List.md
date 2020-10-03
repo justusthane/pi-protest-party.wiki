@@ -1,0 +1,2 @@
+- 3x Pi Zero W, $10/ea: [https://www.adafruit.com/product/3400](https://www.adafruit.com/product/3400)
+- 3x Micro SD cards
