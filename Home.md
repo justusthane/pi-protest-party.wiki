@@ -1,5 +1,5 @@
 # Pi Party|Protest
-
+![](https://github.com/justusthane/pi-party-protest/blob/main/wiki-assets/unsplash-pi.jpg)
 ## The Vision
 
 A portable, self-contained, self-powered network of wireless streaming speakers to be used for protests & dance parties.
