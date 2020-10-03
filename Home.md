@@ -1,4 +1,4 @@
-# Pi Party|Protest
+# Pi Protest|Party
 ![](https://github.com/justusthane/pi-party-protest/blob/main/wiki-assets/unsplash-pi.jpg)
 ## The Vision
 
